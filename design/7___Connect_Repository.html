@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Repository — AutoCure</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4809cd0d27549381===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#022448',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E3FF',
+        'on-primary-container': '#133155',
+        'secondary': '#555F70',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#273140',
+        'tertiary': '#60410C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDC',
+        'on-tertiary-container': '#452B00',
+        'success': '#1B6E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F3E8',
+        'on-success-container': '#114B29',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DC',
+        'on-warning-container': '#5C3600',
+        'info': '#1E4E8C',
+        'on-info': '#FFFFFF',
+        'info-container': '#E6EFFB',
+        'on-info-container': '#143561',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FAF9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#FAF9FC',
+        'surface-dim': '#DAD9DD',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E9E7EB',
+        'surface-container-highest': '#E3E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E0E2EB',
+        'on-surface-variant': '#43474E',
+        'outline': '#74777F',
+        'outline-variant': '#C4C6CF',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#ADC8F5',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'code': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'code-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'code-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen w-full flex flex-col md:flex-row bg-surface">
+
+    <!-- Shared Left Sidebar -->
+    <aside class="hidden md:flex md:flex-col md:w-16 lg:w-[240px] shrink-0 bg-surface-container-lowest border-r border-outline-variant min-h-screen justify-between">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <div class="flex items-center gap-gutter-sm px-1">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.5L4.5 5.8V11.6C4.5 16.4 7.7 20.8 12 22C16.3 20.8 19.5 16.4 19.5 11.6V5.8L12 2.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+              <path d="M9 12.2L11.1 14.3L15.3 9.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="title-lg" class="hidden lg:inline font-headline text-title-lg text-on-surface">AutoCure</span>
+        </div>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-1">
+          <a href="../failures/Failures.html" class="flex items-center justify-center lg:justify-between px-2.5 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">warning</span>
+              <span data-design-text-token="label-lg" class="hidden lg:inline">Failures</span>
+            </span>
+            <span class="hidden lg:inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+          <a href="../history/History.html" class="flex items-center justify-center lg:justify-start gap-gutter-sm px-2.5 py-2 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg" class="hidden lg:inline">History</span>
+          </a>
+          <a href="../repositories/Repositories.html" aria-current="page" class="flex items-center justify-center lg:justify-start gap-gutter-sm px-2.5 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_managed</span>
+            <span data-design-text-token="label-lg" class="hidden lg:inline">Repositories</span>
+          </a>
+        </nav>
+      </div>
+      <div class="hidden lg:block p-gutter-md border-t border-outline-variant">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">GitHub Actions · Live sync</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-surface-container-lowest border-b border-outline-variant px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5">
+          <a href="../repositories/Repositories.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface">Repositories</a>
+          <span class="text-outline">/</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Connect repository</span>
+        </nav>
+        <button type="button" class="inline-flex items-center gap-gutter-sm px-2.5 py-1.5 rounded border border-outline-variant bg-surface-container-lowest hover:bg-surface-container-low">
+          <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">MC</span>
+          <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md text-on-surface">@mchen-dev</span>
+          <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+        </button>
+      </header>
+
+      <main class="flex-1 w-full max-w-[840px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+
+        <!-- Header & 3-Step Indicator -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Connect repository</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Connect your GitHub repository to start monitoring CI/CD failures.</p>
+          </div>
+
+          <ol aria-label="Connection steps" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-2">
+            <li class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-success-container text-on-success-container flex items-center justify-center"><span class="material-symbols-outlined text-[15px]" aria-hidden="true">check</span></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">1. Authorize</span>
+            </li>
+            <li class="flex-1 h-px bg-primary"></li>
+            <li class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">2</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md font-semibold text-primary">2. Select repository</span>
+            </li>
+            <li class="flex-1 h-px bg-outline-variant"></li>
+            <li class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label text-label-sm">3</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">3. Confirm</span>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Step 1 Summary (Authorized) -->
+        <section class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">verified_user</span>
+            <div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">GitHub access authorized for @mchen-dev</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Least-privilege permissions granted for workflow logs, webhooks, and approved fix branches.</p>
+            </div>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Authorized</span>
+        </section>
+
+        <!-- Step 2: Select Repository Picker -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Select a repository</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Choose an available repository to connect. Already connected repositories are disabled.</p>
+          </div>
+
+          <input type="search" placeholder="Search repositories by owner or name..." aria-label="Search repositories" class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md py-2 px-3 focus:border-primary focus:ring-primary">
+
+          <div class="border border-outline-variant rounded divide-y divide-outline-variant">
+            <!-- Selectable -->
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer hover:bg-surface-container-low">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="radio" name="repo" value="acme-corp/payments-ledger" checked class="text-primary focus:ring-primary">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="code-md" class="font-code text-code-md font-medium text-on-surface">acme-corp/payments-ledger</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-surface-container text-on-surface-variant font-label text-label-sm">Private</span>
+                  </div>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Python · GitHub Actions detected</span>
+                </div>
+              </div>
+            </label>
+
+            <!-- Selectable -->
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer hover:bg-surface-container-low">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="radio" name="repo" value="acme-corp/search-indexer" class="text-primary focus:ring-primary">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="code-md" class="font-code text-code-md font-medium text-on-surface">acme-corp/search-indexer</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-surface-container text-on-surface-variant font-label text-label-sm">Internal</span>
+                  </div>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Go · GitHub Actions detected</span>
+                </div>
+              </div>
+            </label>
+
+            <!-- Already Connected (Disabled) -->
+            <div class="flex items-center justify-between gap-gutter-md p-gutter-md bg-surface-container-low">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="radio" name="repo" disabled class="text-outline cursor-not-allowed">
+                <div>
+                  <span data-design-text-token="code-md" class="font-code text-code-md text-on-surface-variant">acme-corp/checkout-api</span>
+                </div>
+              </div>
+              <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-surface-container text-on-surface-variant font-label text-label-sm">Already connected</span>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../repositories/Repositories.html" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low">
+              <span data-design-text-token="label-lg">Back</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">
+              <span data-design-text-token="label-lg">Continue</span>
+            </button>
+          </footer>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+
+</body></html>

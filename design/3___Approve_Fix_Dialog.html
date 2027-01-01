@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Approve and Apply Fix — AutoCure</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4809cd0d27549381===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#022448',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E3FF',
+        'on-primary-container': '#133155',
+        'secondary': '#555F70',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#273140',
+        'tertiary': '#60410C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDC',
+        'on-tertiary-container': '#452B00',
+        'success': '#1B6E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F3E8',
+        'on-success-container': '#114B29',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF1DC',
+        'on-warning-container': '#5C3600',
+        'info': '#1E4E8C',
+        'on-info': '#FFFFFF',
+        'info-container': '#E6EFFB',
+        'on-info-container': '#143561',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FAF9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#FAF9FC',
+        'surface-dim': '#DAD9DD',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E9E7EB',
+        'surface-container-highest': '#E3E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E0E2EB',
+        'on-surface-variant': '#43474E',
+        'outline': '#74777F',
+        'outline-variant': '#C4C6CF',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#ADC8F5',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'code': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'code-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'code-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <!-- Dimmed Failure Review Context Backdrop -->
+  <div class="min-h-screen w-full bg-surface-container-high flex items-center justify-center p-gutter-md">
+
+    <!-- Focused Confirmation Dialog -->
+    <div role="dialog" aria-modal="true" aria-labelledby="approve-dialog-title" class="w-full max-w-[540px] bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <h1 id="approve-dialog-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Approve and apply fix</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">Review the details below before allowing AutoCure to apply this patch.</p>
+        </div>
+        <a href="../failure-review/FailureReview.html" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </a>
+      </header>
+
+      <!-- Validation Passed Callout -->
+      <div class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-success-container text-on-success-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Sandbox validation passed (42 tests passed in 18.4s)</span>
+      </div>
+
+      <!-- Read-Only Summary -->
+      <dl class="bg-surface-container-low border border-outline-variant rounded p-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <div>
+          <dt data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Repository</dt>
+          <dd data-design-text-token="code-sm" class="font-code text-code-sm text-on-surface mt-0.5">acme-corp/checkout-api</dd>
+        </div>
+        <div>
+          <dt data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Base branch</dt>
+          <dd data-design-text-token="code-sm" class="font-code text-code-sm text-on-surface mt-0.5">fix/stripe-webhook-retry</dd>
+        </div>
+        <div>
+          <dt data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Patch ID</dt>
+          <dd data-design-text-token="code-sm" class="font-code text-code-sm text-on-surface mt-0.5">patch_9f3a2c</dd>
+        </div>
+        <div>
+          <dt data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Affected files</dt>
+          <dd data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface mt-0.5 tabular-nums">1 file (<code class="font-code text-code-sm">app/webhooks/retry.py</code>)</dd>
+        </div>
+        <div class="sm:col-span-2">
+          <dt data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Selected application method</dt>
+          <dd data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface mt-0.5">Create fix branch (<code class="font-code text-code-sm">autocure/run-482</code>) and open pull request</dd>
+        </div>
+      </dl>
+
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+        Approving this patch authorizes AutoCure to push the fix branch and open a pull request using the repository’s configured Git workflow.
+      </p>
+
+      <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-end gap-gutter-sm">
+        <a href="../failure-review/FailureReview.html" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low">
+          <span data-design-text-token="label-lg">Cancel</span>
+        </a>
+        <button id="approve-submit-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">
+          <span id="approve-submit-label" data-design-text-token="label-lg">Approve and apply</span>
+        </button>
+      </footer>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('approve-submit-btn');
+      var label = document.getElementById('approve-submit-label');
+      if (!btn || !label) return;
+      btn.addEventListener('click', function () {
+        btn.disabled = true;
+        btn.classList.add('opacity-70', 'cursor-not-allowed');
+        label.textContent = 'Applying fix...';
+      });
+    })();
+  </script>
+
+
+</body></html>

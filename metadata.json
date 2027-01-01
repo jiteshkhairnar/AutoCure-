@@ -1,0 +1,6 @@
+{
+  "name": "AutoCure",
+  "description": "Diagnose failed GitHub Actions runs, review validated patches, and approve fixes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #022448;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D5E3FF;
+  --color-on-primary-container: #133155;
+  --color-secondary: #555F70;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #EBF1FF;
+  --color-on-secondary-container: #273140;
+  --color-tertiary: #60410C;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FFEEDC;
+  --color-on-tertiary-container: #452B00;
+  --color-success: #1B6E3D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E3F3E8;
+  --color-on-success-container: #114B29;
+  --color-warning: #8A5300;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FDF1DC;
+  --color-on-warning-container: #5C3600;
+  --color-info: #1E4E8C;
+  --color-on-info: #FFFFFF;
+  --color-info-container: #E6EFFB;
+  --color-on-info-container: #143561;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-background: #FAF9FC;
+  --color-on-background: #1A1C1E;
+  --color-surface: #FAF9FC;
+  --color-surface-dim: #DAD9DD;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F4F3F7;
+  --color-surface-container: #EEEDF1;
+  --color-surface-container-high: #E9E7EB;
+  --color-surface-container-highest: #E3E2E6;
+  --color-on-surface: #1A1C1E;
+  --color-surface-variant: #E0E2EB;
+  --color-on-surface-variant: #43474E;
+  --color-outline: #74777F;
+  --color-outline-variant: #C4C6CF;
+  --color-inverse-surface: #2F3033;
+  --color-inverse-on-surface: #F1F0F4;
+  --color-inverse-primary: #ADC8F5;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Red Hat Text", sans-serif;
+  --font-headline: "Red Hat Text", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-code: "Red Hat Mono", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-title-lg: 16px;
+  --text-title-lg--line-height: 24px;
+  --text-title-md: 14px;
+  --text-title-md--line-height: 20px;
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-code-md: 13px;
+  --text-code-md--line-height: 20px;
+  --text-code-sm: 12px;
+  --text-code-sm--line-height: 18px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+  }
+
+  select,
+  input[type="text"],
+  input[type="search"],
+  input[type="date"],
+  textarea {
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--color-outline-variant);
+    background-color: var(--color-surface-container-lowest);
+    color: var(--color-on-surface);
+  }
+
+  select:focus,
+  input[type="text"]:focus,
+  input[type="search"]:focus,
+  input[type="date"]:focus,
+  textarea:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 1px var(--color-primary);
+    outline: none;
+  }
+
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.ac-transition {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
